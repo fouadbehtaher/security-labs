@@ -1,0 +1,12 @@
+#include <stdio.h>
+#include <string.h>
+/* Lab binary written for this exercise. Key check: out[i] = rol3(in[i] ^ XORKEY) + i */
+static const unsigned char table[KEYLEN] = { TABLE };
+static unsigned char rol3(unsigned char v) { return (unsigned char)((v << 3) | (v >> 5)); }
+int main(int argc, char **argv) {
+    if (argc != 2 || strlen(argv[1]) != KEYLEN) { puts("Access denied"); return 1; }
+    for (int i = 0; i < KEYLEN; i++)
+        if ((unsigned char)(rol3((unsigned char)argv[1][i] ^ XORKEY) + i) != table[i]) { puts("Access denied"); return 1; }
+    puts("Access granted");
+    return 0;
+}
