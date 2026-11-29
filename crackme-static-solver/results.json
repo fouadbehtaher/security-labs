@@ -1,0 +1,364 @@
+{
+ "summary": {
+  "variants": 50,
+  "solved": 50,
+  "accepted_by_binary": 50,
+  "mean_solve_ms": 3.4,
+  "keylen_range": [
+   10,
+   16
+  ]
+ },
+ "rows": [
+  {
+   "seed": 0,
+   "keylen": 16,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.9
+  },
+  {
+   "seed": 1,
+   "keylen": 11,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 2,
+   "keylen": 16,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.2
+  },
+  {
+   "seed": 3,
+   "keylen": 11,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.2
+  },
+  {
+   "seed": 4,
+   "keylen": 11,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 5,
+   "keylen": 14,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 6,
+   "keylen": 16,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 7,
+   "keylen": 12,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.1
+  },
+  {
+   "seed": 8,
+   "keylen": 11,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.2
+  },
+  {
+   "seed": 9,
+   "keylen": 13,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.2
+  },
+  {
+   "seed": 10,
+   "keylen": 14,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.2
+  },
+  {
+   "seed": 11,
+   "keylen": 13,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.2
+  },
+  {
+   "seed": 12,
+   "keylen": 13,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.2
+  },
+  {
+   "seed": 13,
+   "keylen": 12,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 14,
+   "keylen": 10,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.4
+  },
+  {
+   "seed": 15,
+   "keylen": 11,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 16,
+   "keylen": 12,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 17,
+   "keylen": 14,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.2
+  },
+  {
+   "seed": 18,
+   "keylen": 11,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.4
+  },
+  {
+   "seed": 19,
+   "keylen": 15,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 20,
+   "keylen": 15,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.1
+  },
+  {
+   "seed": 21,
+   "keylen": 11,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.4
+  },
+  {
+   "seed": 22,
+   "keylen": 11,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.6
+  },
+  {
+   "seed": 23,
+   "keylen": 16,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.2
+  },
+  {
+   "seed": 24,
+   "keylen": 15,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 25,
+   "keylen": 13,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.6
+  },
+  {
+   "seed": 26,
+   "keylen": 15,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 4.1
+  },
+  {
+   "seed": 27,
+   "keylen": 15,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 4.1
+  },
+  {
+   "seed": 28,
+   "keylen": 10,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.8
+  },
+  {
+   "seed": 29,
+   "keylen": 14,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.8
+  },
+  {
+   "seed": 30,
+   "keylen": 14,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 31,
+   "keylen": 10,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.6
+  },
+  {
+   "seed": 32,
+   "keylen": 10,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.4
+  },
+  {
+   "seed": 33,
+   "keylen": 14,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 34,
+   "keylen": 14,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.2
+  },
+  {
+   "seed": 35,
+   "keylen": 14,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.4
+  },
+  {
+   "seed": 36,
+   "keylen": 12,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.2
+  },
+  {
+   "seed": 37,
+   "keylen": 15,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 38,
+   "keylen": 15,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.4
+  },
+  {
+   "seed": 39,
+   "keylen": 11,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.2
+  },
+  {
+   "seed": 40,
+   "keylen": 13,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 41,
+   "keylen": 13,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 42,
+   "keylen": 15,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.4
+  },
+  {
+   "seed": 43,
+   "keylen": 10,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 44,
+   "keylen": 13,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 45,
+   "keylen": 12,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.5
+  },
+  {
+   "seed": 46,
+   "keylen": 10,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.5
+  },
+  {
+   "seed": 47,
+   "keylen": 12,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.4
+  },
+  {
+   "seed": 48,
+   "keylen": 14,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  },
+  {
+   "seed": 49,
+   "keylen": 10,
+   "solved": true,
+   "accepted_by_binary": true,
+   "ms": 3.3
+  }
+ ]
+}
