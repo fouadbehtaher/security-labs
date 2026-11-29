@@ -1,0 +1,208 @@
+{
+  "lines_parsed": 2000,
+  "lines_unparsed": 0,
+  "threshold": 5,
+  "failed_password_events": 520,
+  "source_ips_with_failures": 23,
+  "flagged_ips": 10,
+  "failures_from_flagged_ips": 496,
+  "share_of_failures_from_top5_ips": 0.8769,
+  "top_attackers": [
+    {
+      "ip": "183.62.140.253",
+      "failures": 286,
+      "distinct_users": 10,
+      "first": "Dec 10 10:54:29",
+      "last": "Dec 10 11:04:43",
+      "top_users": [
+        [
+          "root",
+          276
+        ],
+        [
+          "oracle",
+          2
+        ],
+        [
+          "zhangyan",
+          1
+        ]
+      ]
+    },
+    {
+      "ip": "187.141.143.180",
+      "failures": 80,
+      "distinct_users": 28,
+      "first": "Dec 10 09:12:48",
+      "last": "Dec 10 09:20:02",
+      "top_users": [
+        [
+          "root",
+          46
+        ],
+        [
+          "oracle",
+          4
+        ],
+        [
+          "git",
+          2
+        ]
+      ]
+    },
+    {
+      "ip": "103.99.0.122",
+      "failures": 46,
+      "distinct_users": 19,
+      "first": "Dec 10 09:11:21",
+      "last": "Dec 10 11:04:45",
+      "top_users": [
+        [
+          "admin",
+          10
+        ],
+        [
+          "root",
+          6
+        ],
+        [
+          "user",
+          4
+        ]
+      ]
+    },
+    {
+      "ip": "112.95.230.3",
+      "failures": 26,
+      "distinct_users": 3,
+      "first": "Dec 10 07:27:52",
+      "last": "Dec 10 07:28:51",
+      "top_users": [
+        [
+          "root",
+          24
+        ],
+        [
+          "pgadmin",
+          1
+        ],
+        [
+          "utsims",
+          1
+        ]
+      ]
+    },
+    {
+      "ip": "5.188.10.180",
+      "failures": 18,
+      "distinct_users": 7,
+      "first": "Dec 10 08:24:35",
+      "last": "Dec 10 08:26:24",
+      "top_users": [
+        [
+          "admin",
+          11
+        ],
+        [
+          "default",
+          2
+        ],
+        [
+          "0101",
+          1
+        ]
+      ]
+    },
+    {
+      "ip": "185.190.58.151",
+      "failures": 17,
+      "distinct_users": 3,
+      "first": "Dec 10 09:07:58",
+      "last": "Dec 10 09:12:59",
+      "top_users": [
+        [
+          "admin",
+          15
+        ],
+        [
+          "123",
+          1
+        ],
+        [
+          "api",
+          1
+        ]
+      ]
+    },
+    {
+      "ip": "123.235.32.19",
+      "failures": 7,
+      "distinct_users": 1,
+      "first": "Dec 10 07:32:27",
+      "last": "Dec 10 07:34:23",
+      "top_users": [
+        [
+          "root",
+          7
+        ]
+      ]
+    },
+    {
+      "ip": "119.4.203.64",
+      "failures": 6,
+      "distinct_users": 1,
+      "first": "Dec 10 10:14:01",
+      "last": "Dec 10 10:14:13",
+      "top_users": [
+        [
+          "admin",
+          6
+        ]
+      ]
+    },
+    {
+      "ip": "52.80.34.196",
+      "failures": 5,
+      "distinct_users": 3,
+      "first": "Dec 10 07:07:45",
+      "last": "Dec 10 10:21:09",
+      "top_users": [
+        [
+          "matlab",
+          3
+        ],
+        [
+          "test9",
+          1
+        ],
+        [
+          "test",
+          1
+        ]
+      ]
+    },
+    {
+      "ip": "60.2.12.12",
+      "failures": 5,
+      "distinct_users": 1,
+      "first": "Dec 10 10:04:54",
+      "last": "Dec 10 10:05:22",
+      "top_users": [
+        [
+          "root",
+          5
+        ]
+      ]
+    }
+  ],
+  "successful_logins": [
+    {
+      "time": "Dec 10 09:32:20",
+      "method": "password",
+      "user": "fztu",
+      "ip": "119.137.62.142",
+      "ip_had_failures": 0,
+      "ip_flagged_as_attacker": false
+    }
+  ]
+}
